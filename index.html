@@ -1,313 +1,509 @@
 <!DOCTYPE html>
-<html lang="kr">
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.3/css/bootstrap.min.css" integrity="sha384-Zug+QiDoJOrZ5t4lssLdxGhVrurbmBWopoEl+M6BdEfwnCJZtKxi1KgxUyJq13dy" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.3.0/ekko-lightbox.css" />
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오영제 (Y. J. Oh) · 인공지능 · Python 전문강사</title>
+  <meta name="description" content="30년 IT 개발 경험을 바탕으로 생성형 AI, LLM 에이전트, 딥러닝, 금융 AI를 가르치는 오영제 강사의 포트폴리오입니다.">
+  <meta property="og:title" content="오영제 (Y. J. Oh) · 인공지능 · Python 전문강사">
+  <meta property="og:description" content="생성형 AI · LLM 에이전트 · 딥러닝 · 금융 AI 강의">
+  <meta property="og:image" content="IMG1183.jpg">
+  <meta name="theme-color" content="#17151f">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <div class="container">
-    <header id="main-header">
-      <div class="row no-gutters">
-        <div class="col-lg-3 col-md-4">
-           <a href="IMG1183.jpg" data-toggle="lightbox"><img src="IMG1183.jpg"></a>
+
+  <!-- ============ Nav ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="#top" class="brand"><span class="brand-mark">YJ</span>오영제</a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#expertise">전문 분야</a></li>
+        <li><a href="#courses">온라인 강의</a></li>
+        <li><a href="#teaching">출강 경력</a></li>
+        <li><a href="#career">경력</a></li>
+        <li><a href="#contact">연락처</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span>인공지능 · Python 전문강사</span>
+          <h1>오영제<span class="en">Young Jea Oh · CAIO, AI Education Lab</span></h1>
+          <p class="lead">
+            현대건설 · 삼성 SDS · 한국씨티은행에서 <strong>30년 넘게 시스템을 만들어 온 개발자</strong>이자,
+            지금은 <strong>생성형 AI와 딥러닝</strong>을 가르치는 강사입니다.
+            원리부터 실무에서 바로 쓰는 코드까지 함께 다룹니다.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#courses">강의 둘러보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="mailto:trimurti@naver.com">강의 · 출강 문의</a>
+          </div>
         </div>
-        <div class="col-lg-9 col-md-8">
-          <div class="d-flex flex-column">
-            <div class="p-4 bg-dark text-white">
-              <div class="d-flex flex-row justify-content-between align-items-left">
-                <h1 class="display-5">오 영제 <br>(Y. J. Oh)</h1>
+        <figure class="portrait" style="margin:0">
+          <img src="IMG1183.jpg" alt="오영제 강사 프로필 사진">
+          <figcaption class="badge">
+            <img src="images/ai-education-lab.png" alt="">
+            <div><b>AI Education Lab</b>AI 교육 연구소</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat"><div class="num">30<small>년+</small></div><div class="label">IT · 소프트웨어 개발 경력</div></div>
+          <div class="stat"><div class="num">5,900<small>명+</small></div><div class="label">인프런 누적 수강생</div></div>
+          <div class="stat"><div class="num">530<small>개+</small></div><div class="label">인프런 수강평</div></div>
+          <div class="stat"><div class="num">2019<small>~</small></div><div class="label">KOSA · KOSTA · KITRI 출강</div></div>
+        </div>
+        <p class="stats-note">인프런 수치는 2026년 11월 기준입니다.</p>
+      </div>
+    </section>
+
+    <!-- ============ Expertise ============ -->
+    <section id="expertise">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">Expertise</div>
+            <h2>가르치는 분야</h2>
+            <p>최신 생성형 AI부터 딥러닝의 기초, 그리고 오랜 금융권 경험을 살린 금융 데이터 분석까지 다룹니다.</p>
+          </div>
+        </div>
+        <div class="expertise">
+          <article class="exp-card reveal">
+            <div class="exp-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+            </div>
+            <h3>생성형 AI · LLM 에이전트</h3>
+            <p>LLM의 작동 원리를 이해하고, 실제 서비스로 동작하는 AI 에이전트와 RAG 시스템을 만듭니다.</p>
+            <ul class="tags">
+              <li>OpenAI Responses API</li><li>Agents SDK</li><li>LangChain</li><li>RAG</li><li>Transformer</li><li>LLM 파인튜닝</li>
+            </ul>
+          </article>
+          <article class="exp-card reveal">
+            <div class="exp-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6.8l3.2 4M7 17.2l3.2-4M13.8 11l3.4-4M13.8 13l3.4 4"/></svg>
+            </div>
+            <h3>딥러닝 · 머신러닝</h3>
+            <p>입문자를 위한 머신러닝부터 컴퓨터 비전, 시계열, 강화학습, 추천 시스템까지 실습 중심으로 강의합니다.</p>
+            <ul class="tags">
+              <li>PyTorch</li><li>TensorFlow</li><li>CNN · YOLO · DETR</li><li>시계열</li><li>강화학습</li><li>추천 시스템</li>
+            </ul>
+          </article>
+          <article class="exp-card reveal">
+            <div class="exp-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></svg>
+            </div>
+            <h3>금융 AI · 소프트웨어 개발</h3>
+            <p>씨티은행 인터넷 뱅킹 등 금융 시스템 개발 경험을 살려, 금융 데이터 분석과 이상거래 탐지를 가르칩니다.</p>
+            <ul class="tags">
+              <li>금융 머신러닝</li><li>이상거래 탐지</li><li>알고리즘 트레이딩</li><li>Python</li><li>JavaScript</li><li>웹 개발</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Inflearn courses ============ -->
+    <section id="courses">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">Online Courses</div>
+            <h2>인프런 대표 강의</h2>
+            <p>입문부터 실전 에이전트 개발까지, 단계별로 수강할 수 있는 강의를 운영하고 있습니다.</p>
+          </div>
+          <a class="more" href="https://www.inflearn.com/users/44210/@trimurti" target="_blank" rel="noopener">전체 강의 보기 →</a>
+        </div>
+
+        <div class="courses">
+          <a class="course reveal" href="https://inf.run/89LQZ" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/files/courses/343268/cover/01kxsyn3vnt3vhqdxerars9sxc" alt=""></div>
+            <div class="body">
+              <div class="cat">AI 에이전트<span class="new">NEW</span></div>
+              <h3>생성형 AI의 작동 원리부터 나만의 AI Agent 개발까지: Responses API, RAG, Agents SDK</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/XfmCm" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/files/courses/341707/cover/01kq99qeybmgz6tjjq86enbx8m" alt=""></div>
+            <div class="body">
+              <div class="cat">AI 에이전트</div>
+              <h3>실전 LangChain Agent: 중급자를 위한 AI 에이전트 워크플로우와 서비스 구축</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/bzjKW" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/files/courses/341631/cover/01kndm54vjvyjdv6tqgt54v1j2" alt=""></div>
+            <div class="body">
+              <div class="cat">AI 에이전트</div>
+              <h3>실전 OpenAI SDK: 중급자를 위한 AI 에이전트 워크플로우와 서비스 구축</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/nu81z" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/329719/cover/b6919d02-5ddc-48f7-a6b8-bb9b266cd0f4/YJO_3.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">자연어 처리 · LLM</div>
+              <h3>현대적 자연어 처리: Transformer 구조 이해에서 LLM 실전 파인튜닝까지</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/D9r4s" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/332322/cover/f055433a-90b7-4bbc-9670-fe8076c5fd85/332322.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">생성형 AI</div>
+              <h3>생성형 AI 기초와 동작 원리 이해</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/1MFY6" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/files/courses/338840/cover/01k49sve54mbmymtf2fqyxxcd3" alt=""></div>
+            <div class="body">
+              <div class="cat">컴퓨터 비전</div>
+              <h3>실무 밀착형 PyTorch 컴퓨터 비전: CNN에서 최신 DETR까지 완벽 가이드</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/LE5UU" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/333121/cover/77e4ce42-d64b-415f-9d79-ae1603c705f7/333121.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">추천 시스템</div>
+              <h3>실전! 딥러닝 기반 추천 시스템 구축</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/RLp1d" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/333026/cover/cdd54cc9-254c-46a7-b73c-0afb29fa0b89/333026.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">시계열 분석</div>
+              <h3>파이썬과 딥러닝을 활용한 시계열 자료 처리</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/S6yBh" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/330229/cover/a302f21d-ec62-46ca-a48f-aeac27bfcee9/YJO_1.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">금융 AI</div>
+              <h3>실전! 머신러닝/딥러닝 이상거래 탐지 마스터 클래스</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/V5YRg" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/330128/cover/b440dca0-c3cc-49ae-9ab1-75ee3e38b456/YJO_2.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">금융 AI</div>
+              <h3>실전 금융 머신러닝: 파이썬으로 구축하는 중급 투자 전략</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/XEddY" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/330010/cover/bfceda4c-c8e2-4991-9cfa-e6e27a42a96a/RL.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">강화학습</div>
+              <h3>강화학습 입문에서 Deep Q-learning/Policy Gradient까지</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/vgVXW" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/329226/cover/056ed444-5b26-40fc-b4d6-8e03b2f23890/DL_pytorch.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">딥러닝</div>
+              <h3>[PyTorch] 파이토치를 활용한 딥러닝 모델 구축</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/iqhcR" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/328933/cover/b718cf88-f4a9-46ee-ac14-8d52775b25b8/MLDL_python.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">입문</div>
+              <h3>파이썬을 활용한 머신러닝 딥러닝 입문</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+          <a class="course reveal" href="https://inf.run/8v6pU" target="_blank" rel="noopener">
+            <div class="cover"><img loading="lazy" src="https://cdn.inflearn.com/public/courses/324384/cover/b6964a83-cb5a-4ff3-bc4f-9e5515cdcede/ML_jstensorflow2.jpg" alt=""></div>
+            <div class="body">
+              <div class="cat">JavaScript ML</div>
+              <h3>JavaScript와 TensorFlow.js로 배우는 머신러닝</h3>
+              <div class="meta">인프런 강의 보기 →</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Teaching ============ -->
+    <section id="teaching">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">Teaching</div>
+            <h2>기관 출강 경력</h2>
+            <p>국내 주요 IT 교육 기관에서 재직자와 개발자를 대상으로 AI 과정을 진행하고 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="orgs">
+          <article class="org reveal">
+            <div class="org-head">
+              <h3>한국소프트웨어산업협회<span class="abbr">KOSA</span></h3>
+              <span class="period now">2019 – 현재</span>
+            </div>
+            <ul class="lectures">
+              <li>생성형 AI 이해 및 활용</li>
+              <li>OpenAI API를 이용한 생성형 AI 프로그램 개발</li>
+              <li>LangChain 활용 AI 서비스 프로젝트</li>
+              <li>딥러닝 기반 이미지·객체 인식: CNN에서 YOLO·DETR까지</li>
+              <li>하루 만에 배우는 최신 AI Trend</li>
+              <li>파이썬으로 가르치는 쉬운 수학</li>
+              <li>파이썬을 활용한 머신러닝 입문</li>
+              <li>딥러닝을 활용한 자연어 처리</li>
+              <li>파이토치를 활용한 딥러닝 입문</li>
+              <li>파이썬을 활용한 강화학습 입문</li>
+              <li>딥러닝 활용 시계열 자료 분석</li>
+              <li>자바스크립트를 활용한 머신러닝</li>
+              <li>알고리즘으로 배우는 파이썬</li>
+            </ul>
+          </article>
+
+          <div style="display:grid;gap:20px;align-content:start">
+            <article class="org reveal">
+              <div class="org-head">
+                <h3>한국소프트웨어기술진흥협회<span class="abbr">KOSTA</span></h3>
+                <span class="period now">2023 – 현재</span>
               </div>
-            </div>
+              <ul class="lectures">
+                <li>AI 기반 콘텐츠 추천 시스템 구축</li>
+                <li>인공지능 플랫폼과 이미지 분석</li>
+                <li>인공지능 활용 이상거래 검출 기법</li>
+                <li>인공지능 활용 금융자료 분석</li>
+                <li>인공지능 활용 자연어 처리</li>
+                <li>머신러닝 입문 · 파이토치 활용 딥러닝 입문</li>
+                <li>강화학습 입문 · 알고리즘 파이썬</li>
+              </ul>
+            </article>
 
-            <div class="p-3 bg-black">
-              오랜 개발 경험을 가지고 있는 Senior Developer 입니다. 현재는 인공지능과 관련된 강의를 하고 있습니다. 30년 이상 IT 분야에서 쌓아온 지식과 경험을 함께 나누고 싶습니다.
-            </div>
-
-              <div class="d-flex flex-row text-white align-items-stretch text-center">
-                <div class="port-item p-2 bg-primary" data-toggle="collapse" data-target="#home">
-                  <i class="fa fa-home d-block"></i>Home
-                </div>
-                <div class="port-item p-2 bg-success" data-toggle="collapse" data-target="#resume">
-                  <i class="fa fa-graduation-cap d-block"></i>Resume
-                </div>
-                <div class="port-item p-2 bg-warning" data-toggle="collapse" data-target="#work">
-                  <i class="fa fa-folder-open d-block"></i>work
-                </div>
-                <div class="port-item p-2 bg-danger" data-toggle="collapse" data-target="#contact">
-                  <i class="fa fa-envelope d-block"></i>Contact
-                </div>
+            <article class="org reveal">
+              <div class="org-head">
+                <h3>한국정보기술연구원<span class="abbr">KITRI</span></h3>
+                <span class="period">2022 – 2025</span>
               </div>
+              <ul class="lectures">
+                <li>파이토치 활용 최신 강화학습 모델 구축하기</li>
+                <li>AI 기반 콘텐츠 추천 시스템 구축</li>
+                <li>인공지능 플랫폼과 이미지 분석</li>
+                <li>인공지능 활용 이상거래 검출 기법</li>
+                <li>인공지능 활용 금융자료 분석 입문</li>
+                <li>파이썬을 활용한 머신러닝 프로젝트</li>
+              </ul>
+            </article>
+
+            <article class="org reveal">
+              <div class="org-head">
+                <h3>한국씨티은행 인공지능 연구모임</h3>
+                <span class="period">2019</span>
+              </div>
+              <p style="margin:0;color:var(--ink-2);font-size:15px">사내 데이터 사이언스 연구모임을 이끌며 진행한 강좌를 유튜브에 공개했습니다.</p>
+              <a class="yt" href="https://www.youtube.com/channel/UCosaIlpd5lgtb0AY2kOXohw" target="_blank" rel="noopener">
+                <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" rx="4" fill="#ee1c24"/><path d="M8 4l5 3-5 3z" fill="#fff"/></svg>
+                YouTube 강좌 보기 →
+              </a>
+              <p class="hint">검색어: 한국씨티은행 데이터사이언스</p>
+            </article>
           </div>
         </div>
       </div>
-    </header>
+    </section>
 
-    <!-- Home -->
-    <div id="home" class="collapse show">
-      <div class="card card-body bg-primary text-white py-4">
-        <h2>저의 홈페이지에 오신 것을 환영 합니다.</h2>
-        <p class="lead">Front-end 와 Back-end programming 기술을 모두 보유한 Full Stack Developer 입니다. 가장 관심 있는 분야는 인공지능과 Fiancial Analysis & Algorithmic Trading 입니다. </p>
-      </div>
-
-      <div class="card card-body py-5">
-        <H3>보유 기술</H3>
-        <hr>
-
-        <h4>Python</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-success" style="width:100%"></div>
-        </div>
-        <h4>Artificial Intelligence</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-danger" style="width:100%"></div>
-        </div>
-        <h4>JavaScript</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-primary" style="width:90%"></div>
-        </div>
-        <h4>HTML5/CSS3</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-warning" style="width:90%"></div>
-        </div>
-        <h4>flask</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-warning" style="width:80%"></div>
-        </div>
-
-      </div>
-
-      <div class="card card-body py-5">
-        <H3>영어</H3>
-        <p>자유롭게 listening 과 speaking 이 가능한 수준입니다.</p>
-        <hr>
-
-        <h4>Reading</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-success" style="width:100%"></div>
-        </div>
-        <h4>listening</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-primary" style="width:90%"></div>
-        </div>
-        <h4>speaking</h4>
-        <div class="progress mb-3">
-          <div class="progress-bar bg-warning" style="width:80%"></div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- resume -->
-    <div id="resume" class="collapse">
-      <div class="card card-body bg-success text-white py-5">
-        <h2>저의 경력 입니다.</h2>
-        <p class="lead">한양대 재료공학과를 졸업하고, 현대건설 전산실, 삼성 SDS, 전자상거래업체 엑스메트릭스, 씨티은행 전산부를 거치며 약 30 년간의 소프트웨어 개발 경험을 가지고 있습니다. 현재는 인공지능과 파이썬을 강의하고 있습니다.</p>
-      </div>
-
-      <div class="card card-body py-4">
-        <h3>근무 경력</h3>
-        <p>현대건설 전산실</p>
-        <p>삼성 SDS</p>
-        <p>엑스메트릭스</p>
-        <p>씨티은행 전산부</p>
-        <p>AI 전문 강사</p>
-      </div>
-
-      <div class="card card-body bg-dark text-white py-4">
-        <h3>보유 기술 입니다.</h3>
-      </div>
-      <div class='card-deck'>
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title">Python Developer</h4>
-            <p class="card-text">Python 을 이용한 다양한 분야의 coding 을 경험하였으며 즉시 활용 가능한 분야는 다음과 같습니다. 특히, 인공지능과 Data Science 및 Finance 부문에 관심을 가지고 많은 study 를 하였습니다.</p>
-            <p class="p-2 mb-3 bg-dark text-white">
-              Pandas, Numpy, Flask, Django, Jupyter Notebook, Tensorflow
-            </p>
+    <!-- ============ Career ============ -->
+    <section id="career">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">Career</div>
+            <h2>개발자에서 AI 강사로</h2>
+            <p>한양대학교 재료공학과를 졸업한 뒤 30여 년간 건설 · IT 서비스 · 전자상거래 · 금융 분야에서 시스템을 개발했습니다.</p>
           </div>
         </div>
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title">JavaScript Developer</h4>
-            <p class="card-text">JavaScript 를 이용한 다양한 분야의 coding 을 경험하였으며 즉시 활용 가능한 분야는 다음과 같습니다. 특히, Blockchain 관련 활용 분야에 관심이 많습니다.</p>
-            <p class="p-2 mb-3 mt-4 bg-dark text-white">
-              Node.js, Express, P5.js, Front-end JavaScript, jQuery
-            </p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title">Web 개발</h4>
-            <p class="card-text">모든 delveoper 가 가져야할 가장 기초적인 소양이며 자신의 사업을 창업하기 위해 필수적인 기술입니다.</p>
-            <p class="p-2 mb-3 mt-5 bg-dark text-white">
-              HTML5, CSS3, Bootstrap4, Flask, Django, Node/Express, Cloud Service
-            </p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="card-body">
-            <h4 class="card-title">인공지능</h4>
-            <p class="card-text">4 차 산업혁명의 가장 hot 한 분야로서 트렌드에 관심을 가지고 계속 study 하고 있습니다. </p>
-            <p class="p-2 mb-3 mt-5 bg-dark text-white">
-              Deep Learning, Tensorflow, Pytorch
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
 
-    <!-- work -->
-    <div id="work" class="collapse">
-      <div class="card card-body bg-warning py-5">
-        <h2>경험한 프로젝트와 교육과정 입니다.</h2>
-        <p class="lead">과거 개발 경험을 가진 프로젝트에서 사용한 기술들은 이미 out-date 되어 있으므로 Coursera, Udemy, Udacity 등의 MOOC site 교육 과정을 통해 최신의 기술을 습득하고 훈련하고 있습니다.</p>
-      </div>
+        <div class="career">
+          <ol class="timeline reveal">
+            <li class="current">
+              <h3>AI Education Lab · CAIO</h3>
+              <p>AI 교육 연구소를 운영하며 인프런과 KOSA · KOSTA 등에서 생성형 AI와 딥러닝 강의</p>
+            </li>
+            <li>
+              <h3>한국씨티은행 전산부</h3>
+              <p>인터넷 뱅킹 개발, 사내 인공지능 연구모임 운영</p>
+            </li>
+            <li>
+              <h3>엑스메트릭스</h3>
+              <p>전자상거래 시스템 개발</p>
+            </li>
+            <li>
+              <h3>삼성 SDS</h3>
+              <p>삼성전자 표준회계 · ERP, 체신부 전자종합통장, 종합금융사 펀드관리</p>
+            </li>
+            <li>
+              <h3>현대건설 전산실</h3>
+              <p>재무회계 시스템 개발</p>
+            </li>
+          </ol>
 
-      <div class="card card-body py-4">
-        <h3>개발 경력 (대표 프로젝트)</h3>
-
-        <p>현대건설 재무회계</p>
-        <p>체신부 전자종합통장</p>
-        <p>종합금융사 펀드관리</p>
-        <p>삼성전자 표준회계</p>
-        <p>삼성전자 ERP</p>
-        <p>엑스메트릭스 전자상거래</p>
-        <p>씨티은행 인터넷 뱅킹</p>
-        <p>알고리즘 트레이딩 시스템</p>
-
-        <hr>
-        <h3>최근 수료한 신기술 과정</h3>
-        <hr>
-        <h3>Python</h3><br>
-        <h4>Artificial Intelligence</h4>
-
-        <a href="coursera6.png" data-toggle="lightbox"> Machine Learning (Coursera)</a>
-        <a href="coursera5.png" data-toggle="lightbox">Neural Networks and Deep Learning (Coursera)</a>
-        <a href="coursera4.png" data-toggle="lightbox">Structuring Machine Learning Projects (Coursera)</a>
-        <a href="coursera3.png" data-toggle="lightbox">Improving Deep Neural Networks: Hyperparameter tuning, Regularization and Optimization (Coursera)</a>
-        <p>Machine Learning for Trading (Udacity)<br>
-        <a href="#" data-toggle="lightbox">Machine Learning A-Z™: Hands-On Python & R In Data Science (Udemy)</a><br>
-        <a href="#" data-toggle="lightbox">Deep Learning A-Z™: Hands-On Artificial Neural Networks (Udemy)</a><br>
-        <a href="#" data-toggle="lightbox">Complete Guide to TensorFlow for Deep Learning with Python (Udemy)</a>
-        </p>
-
-        <h4>Data Science</h4>
-
-        <a href="coursera1.png" data-toggle="lightbox">Introduction to Data Science in Python (Coursera)</a>
-        <a href="UCZBN7LAQB.jpg" data-toggle="lightbox">Python for Financial Analysis and Algorithmic Trading (Udemy)</a>
-        <br>
-
-        <h4>Flask Web programming</h4>
-        <a href="UCRVCYMWJF.jpg" data-toggle="lightbox">Professional Python Web Development Using Flask (Udemy)</a>
-        <a href="#" data-toggle="lightbox">Advanced Scalable Python Web Development Using Flask (Udemy)</a>
-        <a href="#" data-toggle="lightbox">REST APIs with Flask and Python (Udemy)</a>
-
-        <br>
-        <hr>
-        <h3>JavaScript</h3><br>
-        <h4>Advanced Web Development</h4>
-
-        <a href="UCP59M6RND.jpg" data-toggle="lightbox">Build a Responsive Website with HTML5, CSS4 and Bootstrap4 (Udemy)</a>
-        <a href="UC5M6W7ULP.jpg" data-toggle="lightbox">Bootstrap 4 From Scratch With 5 Projects (Udemy)</a>
-        <a href="UCRS1CNIJD.jpg" data-toggle="lightbox">The Web Developer Bootcamp (Udemy)</a>
-        <br>
-
-        <h4>Blockchain</h4>
-
-        <p>IBM Blockchain Foundation for Developers (Coursera)<br>
-           Bitcoin and Cryptocurrency Technologies (Coursera)<br>
-        <a href="UCVDSEKQCV.jpg" data-toggle="lightbox">Build and Deploy Your First Decentralized App with Etherem (Udemy)</a><br>
-        Getting Started with Ethereum Solidity Development (Udemy)<br>
-        <a href="#" data-toggle="lightbox">Ethereum Developer Masterclass: Build Real World Projects (Udemy)</a>
-        </p>
-
-        <hr>
-        <h4>Others</h4>
-
-        <a href="coursera2.png" data-toggle="lightbox">Google Cloud Platform Fundamentals: Core Infrastructure (Coursera)</a>
-      </div>
-    </div>
-
-    <!-- contact -->
-    <div id="contact" class="collapse">
-      <div class="card card-body bg-danger text-white py-3">
-        <h2>저의 연락처 입니다.</h2>
-        <p class="lead">현재 전문 AI 강사로 활동하고 있습니다.</p>
-      </div>
-      <div class="card card-body py-3">
-        <h3>제 이메일은 trimurti@naver.com 입니다. </h3>
-        <!-- <form action="">
-          <div class="form-group">
-            <div class="input-group input-group-lg">
-              <span class="input-group-addon bg-danger text-white">
-                <i class="fa fa-user p-2"></i>
-              </span>
-              <input type="text" class="form-control bg-dark text-white" placeholder="성명">
+          <div>
+            <div class="panel reveal">
+              <h3>자격 · 위촉</h3>
+              <ul class="creds">
+                <li>
+                  <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></div>
+                  <div><b>인공지능 산업 전문가 (CAIO) 등록</b><span>(사)한국인공지능협회 · 2020</span></div>
+                </li>
+                <li>
+                  <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-5 9 5-9 5z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg></div>
+                  <div><b>인공지능 분야 자문위원</b><span>고려사이버대학교 산학협력단 · 2020 – 2021</span></div>
+                </li>
+              </ul>
+            </div>
+            <div class="panel reveal">
+              <h3>대표 개발 프로젝트</h3>
+              <ul class="projects">
+                <li>현대건설 재무회계</li>
+                <li>체신부 전자종합통장</li>
+                <li>종합금융사 펀드관리</li>
+                <li>삼성전자 표준회계</li>
+                <li>삼성전자 ERP</li>
+                <li>엑스메트릭스 전자상거래</li>
+                <li>씨티은행 인터넷 뱅킹</li>
+                <li>알고리즘 트레이딩 시스템</li>
+              </ul>
             </div>
           </div>
-          <div class="form-group">
-            <div class="input-group input-group-lg">
-              <span class="input-group-addon bg-danger text-white">
-                <i class="fa fa-envelope p-1"></i>
-              </span>
-              <input type="email" class="form-control bg-dark text-white" placeholder="이메일">
-            </div>
-          </div>
-          <div class="form-group">
-            <div class="input-group input-group-lg">
-              <span class="input-group-addon bg-danger text-white">
-                <i class="fa fa-pencil p-1"></i>
-              </span>
-              <textarea rows="5" class="form-control bg-dark text-white" placeholder="메시지"></textarea>
-            </div>
-          </div>
-          <input type="submit" value="Submit" class="btn btn-danger btn-block btn-lg">
-        </form> -->
-      </div>
-    </div>
+        </div>
 
-    <!-- Footer -->
-    <footer id="main-footer" class="p-5 bg-dark text-wite">
-      <div class="row">
-        <div class="col-d-6">
-          <a href="#" id="theLink" class="btn btn-outline-light"><i class="fa fa-cloud"></i> Download Resume</a>
+        <details class="history reveal">
+          <summary>이전에 수료한 온라인 과정<span>Coursera · Udemy · Udacity</span></summary>
+          <div class="history-body">
+            <div>
+              <h4>인공지능 · 데이터 사이언스</h4>
+              <ul>
+                <li><a href="coursera6.png" target="_blank">Machine Learning (Coursera)</a></li>
+                <li><a href="coursera5.png" target="_blank">Neural Networks and Deep Learning (Coursera)</a></li>
+                <li><a href="coursera3.png" target="_blank">Improving Deep Neural Networks (Coursera)</a></li>
+                <li><a href="coursera4.png" target="_blank">Structuring Machine Learning Projects (Coursera)</a></li>
+                <li><a href="coursera1.png" target="_blank">Introduction to Data Science in Python (Coursera)</a></li>
+                <li><a href="UCZBN7LAQB.jpg" target="_blank">Python for Financial Analysis and Algorithmic Trading (Udemy)</a></li>
+                <li>Machine Learning for Trading (Udacity)</li>
+              </ul>
+            </div>
+            <div>
+              <h4>웹 개발</h4>
+              <ul>
+                <li><a href="UCRVCYMWJF.jpg" target="_blank">Professional Python Web Development Using Flask (Udemy)</a></li>
+                <li><a href="UCRS1CNIJD.jpg" target="_blank">The Web Developer Bootcamp (Udemy)</a></li>
+                <li><a href="UCP59M6RND.jpg" target="_blank">Build a Responsive Website with HTML5, CSS and Bootstrap 4 (Udemy)</a></li>
+                <li><a href="UC5M6W7ULP.jpg" target="_blank">Bootstrap 4 From Scratch With 5 Projects (Udemy)</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>블록체인 · 클라우드</h4>
+              <ul>
+                <li><a href="UCVDSEKQCV.jpg" target="_blank">Build and Deploy Your First Decentralized App with Ethereum (Udemy)</a></li>
+                <li>IBM Blockchain Foundation for Developers (Coursera)</li>
+                <li>Bitcoin and Cryptocurrency Technologies (Coursera)</li>
+                <li><a href="coursera2.png" target="_blank">Google Cloud Platform Fundamentals: Core Infrastructure (Coursera)</a></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact" style="padding-bottom:0">
+      <div class="wrap">
+        <div class="contact reveal">
+          <div>
+            <h2>강의와 출강 문의를<br>기다립니다</h2>
+            <p>기업 · 기관 맞춤 AI 교육, 생성형 AI 도입 자문 등 무엇이든 편하게 연락 주세요.</p>
+          </div>
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:trimurti@naver.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <div><b>trimurti@naver.com</b><span>이메일</span></div>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.inflearn.com/users/44210/@trimurti" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M10 8.5l4 2-4 2z"/><path d="M8 21h8"/></svg>
+                <div><b>인프런 강사 페이지</b><span>inflearn.com</span></div>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/ironmanciti" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg>
+                <div><b>GitHub</b><span>github.com/ironmanciti</span></div>
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-    </footer>
+    </section>
+  </main>
 
-  </div>
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> 오영제 · AI Education Lab</span>
+      <a href="#top" style="text-decoration:none">맨 위로 ↑</a>
+    </div>
+  </footer>
 
-  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.3/js/bootstrap.min.js" integrity="sha384-a5N7Y/aK3qNeh15eJKGWxsqtnX/wWdSZSKp+81YjTmS15nvnvxKHuzaWwXHDli+4" crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.3.0/ekko-lightbox.js"></script>
   <script>
-    $('.port-item').click(function(){
-      $('.collapse').collapse('hide')
+    // Mobile menu
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
     });
+    links.addEventListener('click', e => { if (e.target.tagName === 'A') links.classList.remove('open'); });
 
-    $(document).on('click', '[data-toggle="lightbox"]', function(event) {
-                event.preventDefault();
-                $(this).ekkoLightbox();
+    // Nav border on scroll
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
+    onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+    // Reveal on scroll
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Highlight current section in nav
+    const navMap = new Map([...links.querySelectorAll('a')].map(a => [a.getAttribute('href').slice(1), a]));
+    const so = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = navMap.get(en.target.id);
+        if (a && en.isIntersecting) { navMap.forEach(x => x.classList.remove('active')); a.classList.add('active'); }
       });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    navMap.forEach((_, id) => { const s = document.getElementById(id); if (s) so.observe(s); });
 
-    $(document).ready(function() {
-
-      $('#theLink').click(function (event) {
-        event.preventDefault();
-
-        confirm("현재의 일에 만족하므로 이력서는 준비하지 않았습니다.");
-
-      });
-    });
-
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
