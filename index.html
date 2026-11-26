@@ -35,7 +35,7 @@
   <main id="top">
 
     <!-- ============ Hero ============ -->
-    <section class="hero">
+    <section class="hero" id="home">
       <div class="wrap hero-grid">
         <div>
           <span class="eyebrow"><span class="dot"></span>인공지능 · Python 전문강사</span>
@@ -49,7 +49,7 @@
             <a class="btn btn-primary" href="#courses">강의 둘러보기
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <a class="btn btn-ghost" href="mailto:trimurti@naver.com">강의 · 출강 문의</a>
+            <a class="btn btn-ghost" href="#contact">강의 · 출강 문의</a>
           </div>
         </div>
         <figure class="portrait" style="margin:0">
@@ -442,10 +442,10 @@
           </div>
           <ul class="contact-links">
             <li>
-              <a href="mailto:trimurti@naver.com">
+              <button type="button" id="copyEmail" data-email="trimurti@naver.com">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-                <div><b>trimurti@naver.com</b><span>이메일</span></div>
-              </a>
+                <div><b>trimurti@naver.com</b><span id="copyHint">클릭하면 이메일 주소가 복사됩니다</span></div>
+              </button>
             </li>
             <li>
               <a href="https://www.inflearn.com/users/44210/@trimurti" target="_blank" rel="noopener">
@@ -493,15 +493,38 @@
     }, { rootMargin: '0px 0px -8% 0px' });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // Highlight current section in nav
+    // Highlight current section in nav (none while the hero is in view)
     const navMap = new Map([...links.querySelectorAll('a')].map(a => [a.getAttribute('href').slice(1), a]));
     const so = new IntersectionObserver(entries => {
       entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        navMap.forEach(x => x.classList.remove('active'));
         const a = navMap.get(en.target.id);
-        if (a && en.isIntersecting) { navMap.forEach(x => x.classList.remove('active')); a.classList.add('active'); }
+        if (a) a.classList.add('active');
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    navMap.forEach((_, id) => { const s = document.getElementById(id); if (s) so.observe(s); });
+    document.querySelectorAll('main > section[id]').forEach(s => so.observe(s));
+
+    // Copy e-mail address instead of opening a mail app
+    const copyBtn = document.getElementById('copyEmail');
+    const copyHint = document.getElementById('copyHint');
+    const defaultHint = copyHint.textContent;
+    copyBtn.addEventListener('click', async () => {
+      const email = copyBtn.dataset.email;
+      let ok = false;
+      try { await navigator.clipboard.writeText(email); ok = true; }
+      catch {
+        const t = document.createElement('textarea');
+        t.value = email; t.style.position = 'fixed'; t.style.opacity = '0';
+        document.body.appendChild(t); t.select();
+        try { ok = document.execCommand('copy'); } catch {}
+        t.remove();
+      }
+      copyHint.textContent = ok ? '복사되었습니다 ✓' : email;
+      copyBtn.classList.add('copied');
+      clearTimeout(copyBtn._t);
+      copyBtn._t = setTimeout(() => { copyHint.textContent = defaultHint; copyBtn.classList.remove('copied'); }, 2200);
+    });
 
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>

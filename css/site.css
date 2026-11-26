@@ -298,14 +298,18 @@ details.history summary span { font-weight: 400; color: var(--muted); font-size:
 .contact h2 { font-size: clamp(28px, 3.6vw, 40px); letter-spacing: -.025em; line-height: 1.25; margin: 0 0 12px; }
 .contact p { margin: 0; opacity: .75; }
 .contact-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.contact-links a {
+.contact-links button {
+  width: 100%; font: inherit; color: inherit; text-align: left; cursor: pointer;
+}
+.contact-links button.copied span { opacity: 1; font-weight: 700; }
+.contact-links a, .contact-links button {
   display: flex; align-items: center; gap: 14px; text-decoration: none;
   padding: 14px 18px; border-radius: 14px;
   background: color-mix(in srgb, var(--bg) 8%, transparent);
   border: 1px solid color-mix(in srgb, var(--bg) 14%, transparent);
   transition: background .15s;
 }
-.contact-links a:hover { background: color-mix(in srgb, var(--bg) 16%, transparent); }
+.contact-links a:hover, .contact-links button:hover { background: color-mix(in srgb, var(--bg) 16%, transparent); }
 .contact-links svg { width: 20px; height: 20px; flex: none; opacity: .85; }
 .contact-links b { display: block; font-size: 15px; }
 .contact-links span { font-size: 13px; opacity: .65; }
