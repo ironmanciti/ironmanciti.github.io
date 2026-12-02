@@ -42,6 +42,14 @@ test('요약 수치가 목록과 일치한다', () => {
   assert.match(section, /15<small>회<\/small><\/div><div class="label">하프 완주 · 최고 1:33:15/);
 });
 
+test('연락처에 YouTube와 Facebook 링크가 새 탭으로 열린다', () => {
+  const contact = html.match(/<ul class="contact-links">[\s\S]*?<\/ul>/)[0];
+  for (const url of ['https://www.youtube.com/@youngjeaoh2942', 'https://www.facebook.com/Ironmanciti']) {
+    assert.match(contact, new RegExp(`<a href="${url}" target="_blank" rel="noopener">`));
+  }
+  assert.equal((contact.match(/<li>/g) || []).length, 5);
+});
+
 test('잘못된 패널 제목은 -1을 돌려준다', () => {
   assert.equal(countIn('없는 종목'), -1);
 });
